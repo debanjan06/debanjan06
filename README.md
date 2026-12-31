@@ -1,198 +1,63 @@
-# Debanjan Shil | Data Scientist & ML Engineer
+# Debanjan Shil | ML & Data Engineer
 
-<div align="center">
+**Computer Vision · Data Pipelines · Geospatial AI**
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E9EF7&center=true&vCenter=true&width=600&lines=Data+Scientist+%26+ML+Engineer;Building+Production-Ready+AI+Systems;End-to-End+MLOps+Pipeline+Developer;Research+%26+Innovation+Focused)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/debanjan06)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/debanjan06)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bl.sc.p2dsc24032@bl.students.amrita.edu)
-[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@debanjanshil66)
-
-</div>
+[LinkedIn](https://linkedin.com/in/debanjan06) · [Email](mailto:debanjanshil66@gmail.com) · [Medium](https://medium.com/@debanjanshil66)
 
 ## About Me
 
-> **M.Tech Data Science Student** | **Machine Learning Engineer** | **AI Research Enthusiast**
-
-I'm a passionate data scientist who transforms complex problems into intelligent solutions. My expertise spans the complete machine learning lifecycle—from data collection and model development to production deployment and monitoring. I specialize in building scalable, production-ready systems that deliver measurable business impact.
-
-### Core Strengths
-- **Full-Stack Data Science**: End-to-end ML pipeline development
-- **Production Focus**: Scalable systems with robust MLOps practices
-- **Business-Driven**: Solutions that create measurable value
-- **Research Oriented**: Cutting-edge techniques applied to real problems
-- **Problem Solver**: Creative approaches to complex challenges
-
----
-
-## Technical Skills
-
-<div align="center">
-
-### Programming & Data Science
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-### Machine Learning & AI
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-FF6600?style=for-the-badge&logo=xgboost&logoColor=white)
-
-### Data Processing & Analysis
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
-
-### MLOps & Deployment
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-
-### Specialized Areas
-![Computer Vision](https://img.shields.io/badge/Computer_Vision-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![NLP](https://img.shields.io/badge/NLP-FF6B6B?style=for-the-badge&logo=spacy&logoColor=white)
-![Remote Sensing](https://img.shields.io/badge/Remote_Sensing-8B5A3C?style=for-the-badge&logo=satellite&logoColor=white)
-![Time Series](https://img.shields.io/badge/Time_Series-4ECDC4?style=for-the-badge&logo=chart.js&logoColor=white)
-![Deep Learning](https://img.shields.io/badge/Deep_Learning-45B7D1?style=for-the-badge&logo=tensorflow&logoColor=white)
-
-</div>
-
----
+I build computer vision and geospatial ML systems and optimize them to run on edge hardware. I completed my M.Tech in Data Science at Amrita Vishwa Vidyapeetham, Bengaluru (June 2026), and interned in machine learning engineering at Afforestation.org. Based in Bengaluru, open to relocating.
 
 ## Featured Projects
 
-### [Customer Churn Prediction System](https://github.com/debanjan06/Customer-Churn-prediction)
-<img align="right" alt="ML Pipeline" width="300px" src="https://img.shields.io/badge/Production_Ready-ML_System-brightgreen?style=for-the-badge" />
+### [Volumetric-PTv3](https://github.com/debanjan06/volumetric-ptv3): 3D semantic segmentation on the edge
+8-bit QAT model for DALES aerial LiDAR, compressed to an 870 KB ONNX file and deployed on Qualcomm Cloud AI 100.
+**36.98% mIoU · 8.7× latency reduction · 11 W** · [Model on Hugging Face](https://huggingface.co/Debanjan24/volumetric-ptv3-qat-8bit)
 
-**Complete MLOps Implementation**
-- Advanced ML Pipeline with feature engineering and model optimization
-- High-Performance API with fast response times and batch processing
-- Business Intelligence with comprehensive analytics and ROI analysis
-- Production Deployment using Docker and MLflow tracking
+### [GeoSpatial-RAG](https://github.com/debanjan06/geospatial-rag): satellite image retrieval
+Retrieval over Sentinel-2 imagery using CLIP and Vision Transformers.
+**mIoU raised from 8.58% to 37.22% through ablation**
 
-**Technologies**: `Python` `XGBoost` `FastAPI` `Docker` `MLflow`
+### [spatial-streamio](https://github.com/debanjan06/spatial-streamio): LiDAR data pipeline
+Async, memory-mapped streaming with `numpy.memmap` and producer-consumer prefetch.
+**33.33% higher throughput than a sequential baseline on 36.8M points**
 
----
+### [Customer Churn Prediction](https://github.com/debanjan06/Customer-Churn-prediction): predictive analytics
+XGBoost churn model with feature engineering, served through FastAPI, packaged with Docker and tracked in MLflow.
 
+### [LatencyServe-Edge](https://github.com/debanjan06/latency-serve-edge): inference engine in Rust
+Zero-copy tensor loading, a fused Linear+ReLU kernel and MoE routing with Rayon work-stealing.
+**Sub-1.4 ms execution · sub-400 µs lightweight expert latency**
 
-### [Reinforcement Learning Framework](https://github.com/debanjan06/SatelliteRL)
-<img align="right" alt="RL Research" width="300px" src="https://img.shields.io/badge/RL_Research-Advanced_AI-purple?style=for-the-badge" />
+### [SatelliteRL](https://github.com/debanjan06/SatelliteRL): satellite scheduling
+Multi-agent DQN scheduler: **42 targets completed vs. 28 for a greedy heuristic, with 0 anomalies.**
 
-**Advanced AI Research Project**
-- Multi-Agent Systems with complex environment simulation
-- Reinforcement Learning algorithms and optimization techniques
-- Performance Monitoring with comprehensive evaluation metrics
-- Research Innovation pushing boundaries of current methods
+## Research
 
-**Technologies**: `PyTorch` `Reinforcement Learning` `Multi-Agent Systems` `Simulation`
+**An Empirical Evaluation of Proximity Bias and Environmental Occlusion in 2D Spatio-Temporal Graph Normalizing Flows for Anomaly Detection**
+Accepted at CVMI 2026
 
----
+## Technical Skills
 
-## GitHub Analytics
+- **Languages:** Python, SQL, R, JavaScript
+- **ML and vision:** PyTorch, TensorFlow, scikit-learn, OpenCV, YOLO, graph neural networks, normalizing flows
+- **Data:** Pandas, NumPy, Matplotlib, Plotly
+- **Geospatial:** Google Earth Engine, remote sensing
+- **Deployment:** ONNX, Docker, FastAPI, MLflow, AWS
 
-<div align="center">
+## Education and Certifications
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=debanjan06&show_icons=true&theme=tokyonight&count_private=true&hide_border=true)
+- M.Tech, Data Science, Amrita Vishwa Vidyapeetham (2026)
+- B.Tech, Civil Engineering, Maulana Abul Kalam Azad University of Technology (2019–2023)
+- IBM Data Science Professional
+- Remote Sensing Image Acquisition, Analysis and Applications (UNSW)
+- AWS Academy ML Foundation
+- Image Processing (MathWorks)
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=debanjan06&theme=tokyonight&hide_border=true)
+## Writing
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=debanjan06&layout=compact&theme=tokyonight&hide_border=true)
+[Technical articles on Medium](https://medium.com/@debanjanshil66)
 
-</div>
+## Open To
 
----
-
-## Certifications & Education
-
-<div align="center">
-
-| Credential | Institution | Focus Area |
-|:----------:|:-----------:|:----------:|
-| **IBM Data Science Professional** | IBM | Complete Data Science Pipeline |
-| **Remote Sensing Image Acquisition, Analysis and Applications** | UNSW | Geospatial Mapping, Computer Vision, Dimensionality Reduction |
-| **AWS Academy ML Foundation** | Amazon Web Services | Cloud ML & Deployment |
-| **Image Processing Certification** | MathWorks | Computer Vision & Image Analysis |
-
-</div>
-
----
-
-## Areas of Expertise
-
-<div align="center">
-
-```
-Machine Learning Engineering    Data Analytics & Visualization
-Deep Learning & Neural Networks  MLOps & Cloud Deployment  
-Computer Vision Applications    Natural Language Processing
-Real-Time Systems & APIs        Research & Innovation
-```
-
-</div>
-
----
-
-## Key Achievements
-
-<div align="center">
-
-| Achievement | Impact | Domain |
-|:----------:|:------:|:------:|
-| **High-Accuracy Models** | Consistently Strong Performance | Multiple Domains |
-| **Production Systems** | Fast & Scalable Deployment | MLOps & Engineering |
-| **Research Contributions** | Innovation & Publications | AI Research |
-| **Open Source Projects** | Community Impact | Software Development |
-| **Technical Leadership** | Mentoring & Knowledge Sharing | Team Collaboration |
-
-</div>
-
----
-
-## Knowledge Sharing
-
-### Technical Writing
-- [**Production ML Systems: Complete Guide**](https://medium.com/@debanjanshil66)
-  - *Comprehensive technical implementation tutorials*
-  - *Best practices for ML in production*
-
-### Community Contributions
-- **Open Source**: Multiple repositories with detailed documentation
-- **Technical Mentoring**: Supporting fellow data scientists and students
-- **Industry Applications**: Real-world problem solving and innovation
-
----
-
-## Let's Collaborate
-
-<div align="center">
-
-### Areas of Interest
-
-```
-Enterprise ML Solutions        Research & Development
-Open Source Contributions     Technical Education & Mentoring
-Startup & Innovation Projects  Consulting & Advisory Roles
-```
-
-### Currently Seeking
-**Data Science Internships** | **ML Engineering Roles** | **Research Collaborations** | **Open Source Projects**
-
----
-
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/debanjan06)
-[![Email](https://img.shields.io/badge/Get_in_Touch-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bl.sc.p2dsc24032@bl.students.amrita.edu)
-[![Medium](https://img.shields.io/badge/Read_My_Articles-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@debanjanshil66)
-
----
-
-*"Passionate about turning data into actionable insights and building AI systems that make a difference"*
-
-![Profile Views](https://komarev.com/ghpvc/?username=debanjan06&color=brightgreen&style=for-the-badge)
-
-</div>
+ML engineering, computer vision, data engineering and data analyst roles, and research collaborations.
