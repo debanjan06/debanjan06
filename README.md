@@ -1,8 +1,10 @@
-# Debanjan Shil | ML & Data Engineer
+<p align="center"><img src="banner.svg" width="100%" alt="Debanjan Shil, ML &amp; Data Engineer"></p>
 
-**Computer Vision · Data Pipelines · Geospatial AI**
-
-[LinkedIn](https://linkedin.com/in/debanjan06) · [Email](mailto:debanjanshil66@gmail.com) · [Medium](https://medium.com/@debanjanshil66)
+<p align="center">
+<a href="https://linkedin.com/in/debanjan06"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:debanjanshil66@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://medium.com/@debanjanshil66"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
+</p>
 
 ## About Me
 
@@ -10,27 +12,44 @@ I build computer vision and geospatial ML systems and optimize them to run on ed
 
 ## Featured Projects
 
-### [Volumetric-PTv3](https://github.com/debanjan06/volumetric-ptv3): 3D semantic segmentation on the edge
-8-bit QAT model for DALES aerial LiDAR, compressed to an 870 KB ONNX file and deployed on Qualcomm Cloud AI 100.
-**36.98% mIoU · 8.7× latency reduction · 11 W** · [Model on Hugging Face](https://huggingface.co/Debanjan24/volumetric-ptv3-qat-8bit)
-
-### [GeoSpatial-RAG](https://github.com/debanjan06/geospatial-rag): satellite image retrieval
-Retrieval over Sentinel-2 imagery using CLIP and Vision Transformers.
-**mIoU raised from 8.58% to 37.22% through ablation**
-
-### [spatial-streamio](https://github.com/debanjan06/spatial-streamio): LiDAR data pipeline
-Async, memory-mapped streaming with `numpy.memmap` and producer-consumer prefetch.
-**33.33% higher throughput than a sequential baseline on 36.8M points**
-
-### [Customer Churn Prediction](https://github.com/debanjan06/Customer-Churn-prediction): predictive analytics
-XGBoost churn model with feature engineering, served through FastAPI, packaged with Docker and tracked in MLflow.
-
-### [LatencyServe-Edge](https://github.com/debanjan06/latency-serve-edge): inference engine in Rust
-Zero-copy tensor loading, a fused Linear+ReLU kernel and MoE routing with Rayon work-stealing.
-**Sub-1.4 ms execution · sub-400 µs lightweight expert latency**
-
-### [SatelliteRL](https://github.com/debanjan06/SatelliteRL): satellite scheduling
-Multi-agent DQN scheduler: **42 targets completed vs. 28 for a greedy heuristic, with 0 anomalies.**
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>🛰️ <a href="https://github.com/debanjan06/volumetric-ptv3">Volumetric-PTv3</a></h3>
+<p><code>36.98% mIoU · 8.7× faster · 11 W</code></p>
+<p>3D segmentation of aerial LiDAR: an 870 KB 8-bit ONNX model on Qualcomm Cloud AI 100. <a href="https://huggingface.co/Debanjan24/volumetric-ptv3-qat-8bit">Model</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>🌍 <a href="https://github.com/debanjan06/geospatial-rag">GeoSpatial-RAG</a></h3>
+<p><code>mIoU 8.58% → 37.22%</code></p>
+<p>Sentinel-2 image retrieval with CLIP and Vision Transformers, improved through ablation.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>⚡ <a href="https://github.com/debanjan06/spatial-streamio">spatial-streamio</a></h3>
+<p><code>+33.33% throughput</code></p>
+<p>Async, memory-mapped LiDAR streaming pipeline, benchmarked on 36.8M points.</p>
+</td>
+<td width="50%" valign="top">
+<h3>🦀 <a href="https://github.com/debanjan06/latency-serve-edge">LatencyServe-Edge</a></h3>
+<p><code>Sub-1.4 ms execution</code></p>
+<p>Rust inference engine with zero-copy tensor loading and MoE routing.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>📡 <a href="https://github.com/debanjan06/SatelliteRL">SatelliteRL</a></h3>
+<p><code>42 vs. 28 targets</code></p>
+<p>Multi-agent DQN satellite scheduler against a greedy heuristic, with 0 anomalies.</p>
+</td>
+<td width="50%" valign="top">
+<h3>📊 <a href="https://github.com/debanjan06/Customer-Churn-prediction">Customer Churn</a></h3>
+<p><code>XGBoost · FastAPI · MLflow</code></p>
+<p>Churn prediction model with feature engineering, packaged with Docker.</p>
+</td>
+</tr>
+</table>
 
 ## Research
 
@@ -39,11 +58,14 @@ Accepted at CVMI 2026
 
 ## Technical Skills
 
-- **Languages:** Python, SQL, R, JavaScript
-- **ML and vision:** PyTorch, TensorFlow, scikit-learn, OpenCV, YOLO, graph neural networks, normalizing flows
-- **Data:** Pandas, NumPy, Matplotlib, Plotly
-- **Geospatial:** Google Earth Engine, remote sensing
-- **Deployment:** ONNX, Docker, FastAPI, MLflow, AWS
+<p align="center"><img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,opencv,rust,r,js,fastapi,docker,aws" alt="Python, PyTorch, TensorFlow, scikit-learn, OpenCV, Rust, R, JavaScript, FastAPI, Docker, AWS"></p>
+
+| Area | Tools |
+|---|---|
+| **ML and vision** | YOLO, graph neural networks, normalizing flows |
+| **Data** | SQL, Pandas, NumPy, Matplotlib, Plotly |
+| **Geospatial** | Google Earth Engine, remote sensing |
+| **Deployment** | ONNX, MLflow |
 
 ## Education and Certifications
 
