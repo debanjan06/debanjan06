@@ -6,9 +6,15 @@
 <a href="https://medium.com/@debanjanshil66"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"></a>
 </p>
 
-## About Me
+## What I Bring to Your Team
 
-I build computer vision and geospatial ML systems and optimize them to run on edge hardware. I completed my M.Tech in Data Science at Amrita Vishwa Vidyapeetham, Bengaluru (June 2026), and interned in machine learning engineering at Afforestation.org. Based in Bengaluru, open to relocating.
+| You need | What I've done |
+|---|---|
+| **Models that run on limited hardware** | Deployed an 870 KB 8-bit segmentation model on Qualcomm Cloud AI 100, with 8.7× lower latency |
+| **Faster data pipelines** | Raised LiDAR streaming throughput by 33.33% on 36.8M points |
+| **Insight from satellite imagery** | Lifted retrieval mIoU from 8.58% to 37.22% on Sentinel-2 data |
+
+M.Tech in Data Science (2026), with a machine learning engineering internship at Afforestation.org. Based in Bengaluru, open to relocating, and **available to start now**.
 
 ## Featured Projects
 
@@ -38,15 +44,10 @@ I build computer vision and geospatial ML systems and optimize them to run on ed
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 <h3>📡 <a href="https://github.com/debanjan06/SatelliteRL">SatelliteRL</a></h3>
 <p><code>42 vs. 28 targets</code></p>
 <p>Multi-agent DQN satellite scheduler against a greedy heuristic, with 0 anomalies.</p>
-</td>
-<td width="50%" valign="top">
-<h3>📊 <a href="https://github.com/debanjan06/Customer-Churn-prediction">Customer Churn</a></h3>
-<p><code>XGBoost · FastAPI · MLflow</code></p>
-<p>Churn prediction model with feature engineering, packaged with Docker.</p>
 </td>
 </tr>
 </table>
@@ -80,6 +81,6 @@ Accepted at CVMI 2026
 
 [Technical articles on Medium](https://medium.com/@debanjanshil66)
 
-## Open To
+## Let's Talk
 
-ML engineering, computer vision, data engineering and data analyst roles, and research collaborations.
+Hiring for ML engineering, computer vision, data engineering or data analysis? **[Email me](mailto:debanjanshil66@gmail.com)** and I can walk you through any project here: the code, the benchmarks and the trade-offs.
